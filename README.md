@@ -1,6 +1,11 @@
-# RestForge API Client
+﻿# RestForge API Client
 
 A local-first **REST API workbench and mock device server** built with **Node.js**, **HTML5**, **CSS3**, and **Vanilla ES6 JavaScript**.
+
+
+## Screenshot
+
+![RestForge API Client Screenshot](./docs/screenshot.png)
 
 ## Tech Stack
 
