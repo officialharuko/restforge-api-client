@@ -1,0 +1,14 @@
+{
+  "name": "restforge-api-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first REST API workbench and mock device server built with Node.js, HTML5, CSS3, and ES6 JavaScript.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
