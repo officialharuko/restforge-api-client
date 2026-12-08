@@ -2,10 +2,13 @@
 
 A local-first **REST API workbench and mock device server** built with **Node.js**, **HTML5**, **CSS3**, and **Vanilla ES6 JavaScript**.
 
-
-## Screenshot
+## Screenshot & UI Walkthrough
 
 ![RestForge API Client Screenshot](./docs/screenshot.png)
+
+- **Preset Bar & Request Builder**: Quickly load `/api/mock/health`, `/api/mock/devices`, or `/api/mock/echo`, choose an HTTP method (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), and send requests.
+- **Headers & JSON Body Editors**: Edit JSON request headers and payloads side by side before dispatching with the browser `fetch` API.
+- **Response Inspector & History Sidebar**: Displays HTTP status (`200 OK`), round-trip latency (`ms`), formatted JSON output, and clickable `localStorage` request history on the left.
 
 ## Tech Stack
 
@@ -14,31 +17,6 @@ A local-first **REST API workbench and mock device server** built with **Node.js
 | Backend & Mock API | Node.js Built-in `http` & `fs/promises` (Zero external dependencies) |
 | Frontend | HTML5, CSS3 Grid, Vanilla JavaScript (`fetch` API, `localStorage`) |
 | Testing | Node.js Built-in Test Runner (`node --test`) |
-
-## Features
-
-- **HTTP Method Runner** (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) with JSON header & body editors
-- **Built-In Mock Endpoints** (`/api/mock/health`, `/api/mock/devices`, `/api/mock/echo`) for instant offline testing
-- **Latency & Status Inspector** showing exact response time (`ms`) and pretty-printed JSON
-- **Persistent Request History** stored in `localStorage`
-
-## Project Structure
-
-```text
-restforge-api-client/
-├── docs/
-│   └── ARCHITECTURE.md
-├── public/
-│   ├── app.js
-│   ├── index.html
-│   └── styles.css
-├── src/
-│   └── server.js
-├── tests/
-│   └── server.test.js
-├── package.json
-└── README.md
-```
 
 ## Getting Started
 
